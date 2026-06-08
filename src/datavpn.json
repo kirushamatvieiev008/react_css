@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Velora VPN",
+    "country": "Switzerland",
+    "rating": 4.9,
+    "pricePerMonth": 5.99,
+    "servers": 3200,
+    "protocols": ["WireGuard", "OpenVPN", "IKEv2"],
+    "freeTrial": true
+  },
+  {
+    "id": 2,
+    "name": "NordShield VPN",
+    "country": "Panama",
+    "rating": 4.8,
+    "pricePerMonth": 4.99,
+    "servers": 5400,
+    "protocols": ["WireGuard", "OpenVPN"],
+    "freeTrial": false
+  },
+  {
+    "id": 3,
+    "name": "SecureWave VPN",
+    "country": "Germany",
+    "rating": 4.7,
+    "pricePerMonth": 6.49,
+    "servers": 2800,
+    "protocols": ["OpenVPN", "IKEv2"],
+    "freeTrial": true
+  },
+  {
+    "id": 4,
+    "name": "CyberLink VPN",
+    "country": "Romania",
+    "rating": 4.6,
+    "pricePerMonth": 3.99,
+    "servers": 7100,
+    "protocols": ["WireGuard", "OpenVPN"],
+    "freeTrial": false
+  },
+  {
+    "id": 5,
+    "name": "OceanGuard VPN",
+    "country": "Canada",
+    "rating": 4.5,
+    "pricePerMonth": 7.99,
+    "servers": 1900,
+    "protocols": ["WireGuard", "IKEv2"],
+    "freeTrial": true
+  },
+  {
+    "id": 6,
+    "name": "SkyNet VPN",
+    "country": "United States",
+    "rating": 4.4,
+    "pricePerMonth": 5.49,
+    "servers": 4100,
+    "protocols": ["OpenVPN", "IKEv2"],
+    "freeTrial": false
+  },
+  {
+    "id": 7,
+    "name": "IronWall VPN",
+    "country": "Netherlands",
+    "rating": 4.7,
+    "pricePerMonth": 8.99,
+    "servers": 2500,
+    "protocols": ["WireGuard", "OpenVPN", "IKEv2"],
+    "freeTrial": true
+  },
+  {
+    "id": 8,
+    "name": "SafeTunnel VPN",
+    "country": "United Kingdom",
+    "rating": 4.3,
+    "pricePerMonth": 2.99,
+    "servers": 1600,
+    "protocols": ["OpenVPN"],
+    "freeTrial": false
+  },
+  {
+    "id": 9,
+    "name": "Quantum VPN",
+    "country": "Singapore",
+    "rating": 4.8,
+    "pricePerMonth": 9.99,
+    "servers": 6200,
+    "protocols": ["WireGuard", "OpenVPN"],
+    "freeTrial": true
+  },
+  {
+    "id": 10,
+    "name": "NovaSecure VPN",
+    "country": "France",
+    "rating": 4.6,
+    "pricePerMonth": 4.49,
+    "servers": 3400,
+    "protocols": ["WireGuard", "IKEv2"],
+    "freeTrial": true
+  }
+]

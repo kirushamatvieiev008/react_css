@@ -1,0 +1,26 @@
+.list {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: space-between;
+}
+
+.item {
+    width: 300px;
+    background-color: red;
+    text-align: left;
+    padding: 30px;
+}
+
+.isInStock {
+    background-color: green;
+}
+
+.isNotInStock {
+    background-color: red;
+}
+
+.middle {
+    background-color: yellow;
+}
